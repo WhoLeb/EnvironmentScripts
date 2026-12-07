@@ -3,12 +3,13 @@
 
 # Drop any aliases with the same names (e.g. from oh-my-bash or distro defaults),
 # otherwise they shadow or break the function definitions below.
-unalias ga gaa gs gst gl gco gb gsw gpl gpf gcm gca gcan gd gdmb gmb 2>/dev/null
+unalias ga gaa gs gst gstp gl gco gb gsw gpl gpf gcm gca gcan gd gdmb gmb 2>/dev/null
 
 function ga   { git add "$@"; }
 function gaa  { git add .; }
 function gs   { git status -s; }
 function gst  { git stash "$@"; }
+function gstp { git stash pop; }
 function gco  { git checkout "$@"; }
 function gb   { git branch "$@"; }
 function gsw  { git switch "$@"; }
